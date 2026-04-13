@@ -1,0 +1,180 @@
+@charset "UTF-8";
+/* ================= VARIABLES ================= */
+/* 🔥 main background */
+/* 🔥 card background */
+/* ================= BODY ================= */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+  text-align: center;
+  transition: 0.3s;
+}
+body.dark-theme {
+  background: linear-gradient(to bottom, #0f172a, #020617); /* 🔥 main change */
+  color: #ffffff;
+}
+
+/* ================= HEADER ================= */
+header {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= INTRO ================= */
+.intro {
+  margin: 30px 0;
+}
+.intro p {
+  color: #444;
+}
+
+/* ================= SEARCH ================= */
+.search-section {
+  margin: 30px 0;
+}
+.search-section #movieInput {
+  max-width: 400px;
+  margin: auto;
+  border-radius: 25px;
+  padding: 10px;
+}
+.search-section button {
+  margin-top: 10px;
+}
+
+/* ================= MOVIE CARDS ================= */
+.movie-card {
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  background: white;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+.movie-card img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  background: #000;
+  border-radius: 10px;
+}
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+/* ================= BUTTONS ================= */
+.btn-primary {
+  border-radius: 25px;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  border: none;
+}
+
+.btn-success {
+  border-radius: 20px;
+}
+
+.theme-btn {
+  margin: 25px auto;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* ================= RESULT CARD ================= */
+.result-card {
+  background: white;
+  padding: 20px;
+  margin: 40px auto;
+  max-width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease;
+}
+.result-card img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  background: #000;
+  border-radius: 10px;
+}
+
+/* ================= CONTACT FORM ================= */
+.contact-form {
+  max-width: 450px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+}
+.contact-form textarea {
+  min-height: 120px;
+  min-width: 100px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: #333;
+  color: white;
+  padding: 15px;
+}
+
+/* ================= DARK THEME ================= */
+
+body.dark-theme header {
+  background: linear-gradient(to right, #1e293b, #334155);
+  border-bottom: 1px solid #475569;
+}
+
+body.dark-theme .intro p {
+  color: #cbd5f5;
+}
+
+body.dark-theme .movie-card,
+body.dark-theme .result-card,
+body.dark-theme .contact-form {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #ffffff;
+}
+body.dark-theme footer {
+  background: #020617;
+}
+body.dark-theme .btn-primary {
+  background: linear-gradient(to right, #38bdf8, #0ea5e9);
+}
+body.dark-theme .theme-btn {
+  background: linear-gradient(to right, #1e293b, #020617);
+}
+
+body.dark-theme h2 {
+  color: #38bdf8;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  #movieInput {
+    width: 90%;
+  }
+  .movie-card img {
+    max-height: 250px;
+  }
+  .contact-form {
+    max-width: 90%;
+    padding: 20px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

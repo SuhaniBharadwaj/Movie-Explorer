@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Explorer</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="bootstrap-4/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class ="navbar navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">🎬 Movie Explorer</a>
+        <button class="btn btn-outline-light btn-sm" onclick="changeTheme()">🌙 Theme</button>
+    </nav>
+   
+
+    <!-- Header -->
+    <header class="text-center py-3 shadow">
+        <h1>🎬 Movie Explorer</h1>
+        <p>Find and explore your favorite movies easily</p></header>
+        <!-- Search -->
+         
+        <section class="search-section text-center mb-4">
+            <input type="text" id="movieInput" class="form-control w-50 mx-auto" placeholder="Search for a movie...">
+            <button onclick="searchMovie()" class="btn btn-primary mt-2">Search</button>
+        </section>
+
+    <main class="container">
+
+        <!-- Intro -->
+        <section class="intro text-center my-4">
+            <h2>Welcome to Movie Explorer</h2>
+            <p>Explore movies and discover new favorites.</p>
+        </section>
+
+        <!-- Result -->
+        <div id="movieResult" class="text-center"></div>
+
+        
+
+        <!-- Movies -->
+        <section class="row justify-content-center mt-4">
+
+            <div class="col-md-4">
+                <div class="movie-card card p-3">
+                    <h5>🍿 Today’s Pick</h5>
+                    <img src="images/img1.jpeg" class="img-fluid" alt="Interstellar">
+                    <p><strong>Movie Name:</strong> Interstellar</p>
+                    <p>A visually stunning journey through space and time.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="movie-card card p-3">
+                    <h5>🎥 Featured Movie</h5>
+                    <img src="images/img2.jpeg" class="img-fluid" alt="Lion King">
+                    <p><strong>Movie Name:</strong> Lion King</p>
+                    <p>An inspiring story of courage and leadership.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="movie-card card p-3">
+                    <h5>🎥 Featured Movie</h5>
+                    <img src="images/img3.jpeg" class="img-fluid" alt="Lion King">
+                    <p><strong>Movie Name:</strong> Inception</p>
+                    <p>A mind-bending film exploring dreams and the subconscious</p>
+                </div>
+            </div>
+
+
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form text-center mt-5">
+            <h2>📩 Contact Us</h2>
+
+            <input type="text" id="name" class="form-control my-2" placeholder="Enter your name">
+            <input type="email" id="email" class="form-control my-2" placeholder="Enter your email">
+            <textarea id="message" class="form-control my-2" placeholder="Enter your message"></textarea>
+
+            <button onclick="submitForm()" class="btn btn-success mt-2">Submit</button>
+
+            <p id="formMessage"></p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-3 mt-4">
+        <p>©️ 2026 Movie Explorer | Created by Suhani</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap-4/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
